@@ -7,11 +7,11 @@ dist: focal
 install: skip
 
 stages:
-  - name: test-build
+  - name: test-build-pr
 
 jobs:
   include:
-    - stage: test-build
+    - stage: test-build-pr
       name: testing
       script: true
 
